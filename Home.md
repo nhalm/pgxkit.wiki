@@ -4,19 +4,18 @@
 
 ## Quick Navigation
 
-### 📚 Documentation
+### Documentation
 - [Getting Started](Getting-Started) - Setup and basic usage
 - [API Reference](API-Reference) - Complete API documentation
 - [Examples](Examples) - Practical code examples and use cases
 
-### 🚀 Performance & Production
+### Performance & Production
 - [Performance Guide](Performance-Guide) - Optimization strategies and best practices
 - [Production Guide](Production-Guide) - Deployment and production considerations
 - [Testing Guide](Testing-Guide) - Testing strategies and golden tests
 
-### 🔧 Development
+### Development
 - [Contributing](Contributing) - How to contribute to pgxkit
-- [Migration Guide](Migration-Guide) - Upgrading between versions
 - [FAQ](FAQ) - Frequently asked questions
 
 ## Key Features
@@ -80,4 +79,4 @@ This wiki is actively maintained and synchronized with the repository documentat
 
 ---
 
-*Last updated: [Auto-generated timestamp will be inserted here during sync]* 
+*Last updated: December 2024* 
